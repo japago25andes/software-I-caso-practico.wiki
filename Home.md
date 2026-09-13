@@ -4,9 +4,6 @@
 
 > [!NOTE]
 > **Tipo de actividad:** Laboratorio (grupal, en clase).
-> **Ubicación sugerida en el curso:** Taller 4 — modelo de dominio, actividades e historias de usuario (semanas 11-12).
-> **Nota y peso:** a definir por el docente en el momento de aplicarlo.
-> **Modalidad:** grupos aleatorios de máximo 4 estudiantes, conformados en clase.
 
 <br>
 
@@ -21,7 +18,6 @@
 - [📦 Entregables](#-entregables)
 - [✅ Guía de evaluación](#-guía-de-evaluación)
 - [⚠️ Errores comunes a vigilar](#️-errores-comunes-a-vigilar)
-- [⏱️ Tiempo estimado](#️-tiempo-estimado)
 - [🛠️ Recursos de apoyo](#️-recursos-de-apoyo)
 
 <br>
@@ -62,7 +58,7 @@ Antes de este laboratorio el estudiante ya debe conocer:
 - Qué es una historia de usuario y el formato *Como / Quiero / Para*.
 - La diferencia entre épica, actividad e historia de usuario (visto con el caso ejemplo).
 - Criterios INVEST para una buena historia de usuario.
-- Sintaxis básica de Gherkin (`Dado` / `Cuando` / `Entonces`) — si no se ha visto formalmente, dedicar 10 minutos al inicio del laboratorio a un ejemplo rápido (ver [Recursos de apoyo](#️-recursos-de-apoyo)).
+- Sintaxis básica de Gherkin (`Dado` / `Cuando` / `Entonces`) — si no se ha visto formalmente, conviene repasarlo con un ejemplo rápido antes de empezar (ver [Recursos de apoyo](#️-recursos-de-apoyo)).
 - Manejo básico de draw.io (formas, conectores, colores) — no requiere experiencia previa, la interfaz es intuitiva.
 
 <br>
@@ -103,17 +99,18 @@ Cada caso vive en su propio archivo (`lab-caso-1-herramientas.md` … `lab-caso-
 > Saltarse pasos (ir directo a escribir historias sin identificar épicas)
 > suele producir mapas desordenados.
 
-1. **Lectura individual (10 min).** Cada integrante lee la conversación asignada por su cuenta y subraya: nombres de personas, verbos de negocio que se repiten, y frases que suenen a "esto es indispensable" o "esto puede esperar".
-2. **Puesta en común — identificar personas y backbone (20-25 min).** En grupo, listan las 3 personas con su descripción, y arman el backbone de épicas agrupándolas en los momentos del proceso que vean (no hace falta usar 4 grupos exactos como el ejemplo — usen los que tenga sentido para su caso).
-3. **Montar el mapa en draw.io (30-35 min).** Personas arriba, backbone de épicas, actividades debajo de cada épica, y luego las historias de usuario ubicadas en 3 bandas de release horizontales — igual que el mapa interactivo de referencia. Cada tarjeta debe indicar a qué actor pertenece.
-4. **Pasar el backlog a formato Jira (25-30 min).** En una hoja de cálculo o tablero Jira real, una fila por historia con las columnas de la sección [Entregables](#-entregables), incluyendo el criterio de aceptación en Gherkin.
-5. **Cierre — 1 decisión que discutieron (5 min por grupo, opcional en plenaria).** Cada grupo cuenta brevemente una historia que discutieron mucho para decidir en qué release iba, y por qué.
+1. **Lectura individual.** Cada integrante lee la conversación asignada por su cuenta y subraya: nombres de personas, verbos de negocio que se repiten, y frases que suenen a "esto es indispensable" o "esto puede esperar".
+2. **Puesta en común — identificar personas y backbone.** En grupo, listan las 3 personas con su descripción, y arman el backbone de épicas agrupándolas en los momentos del proceso que vean (no hace falta usar 4 grupos exactos como el ejemplo — usen los que tenga sentido para su caso).
+3. **Montar el mapa en draw.io.** Personas arriba, backbone de épicas, actividades debajo de cada épica, y luego las historias de usuario ubicadas en 3 bandas de release horizontales — igual que el mapa interactivo de referencia. Cada tarjeta debe indicar a qué actor pertenece.
+4. **Pasar el backlog a formato Jira.** En una hoja de cálculo o tablero Jira real, una fila por historia con las columnas de la sección [Entregables](#-entregables), incluyendo el criterio de aceptación en Gherkin.
+5. **Preparar la presentación de exposición.** A partir del mapa y el backlog ya construidos, arman las diapositivas para sustentar el ejercicio en clase (ver [Entregables](#-entregables) para el contenido esperado).
+6. **Cada integrante escribe a mano sus 3 historias.** De forma individual, cada estudiante toma 3 historias del backlog del grupo y las transcribe a mano en formato Como/Quiero/Para — así se verifica que cada persona entendió el ejercicio, no solo quien lo consolidó en la hoja de cálculo.
 
 <br>
 
 ## 📦 Entregables
 
-Cada grupo entrega **dos artefactos**, con los nombres de los integrantes:
+Cada grupo entrega **cuatro artefactos** — los primeros tres a nivel de grupo, el cuarto de forma individual — con los nombres de los integrantes:
 
 ### 1. Mapa en draw.io
 - Las 3 personas con su descripción.
@@ -137,6 +134,31 @@ Tabla (Excel, Sheets, o Jira real) con estas columnas:
 > productor cambia el precio y guarda, entonces el nuevo precio se refleja
 > inmediatamente en el catálogo que ve el consumidor."*
 
+### 3. Presentación para exposición en clase
+Diapositivas mínimas:
+
+1. **Objetivo del negocio** — qué problema resuelve la plataforma y para quién (la propuesta de valor, en una frase).
+2. **Actores** — las 3 personas del mapa, con su descripción.
+3. **Épicas** — el backbone completo, agrupado por momento del proceso.
+4. **Priorización y releases** — cómo quedó repartido el alcance en Release 1/2/3 y **por qué** (la justificación de negocio de al menos una decisión concreta).
+5. **Una historia en detalle** — una historia de usuario completa con su criterio de aceptación en Gherkin, como ejemplo de profundidad.
+6. **El mapa completo** — captura de pantalla del draw.io como cierre visual.
+
+> [!TIP]
+> Las diapositivas 4 y 5 son las que más distinguen una buena exposición de
+> una superficial: cualquiera puede mostrar el mapa terminado, pero explicar
+> *por qué* una historia quedó en Release 2 y no en Release 1, o *cómo* se ve
+> un criterio de aceptación bien escrito, demuestra que el grupo entendió la
+> técnica y no solo llenó un formato.
+
+### 4. Historias de usuario escritas a mano (individual)
+Cada integrante del grupo escribe a mano — en papel, no digital — **3 historias de usuario tomadas de su propio backlog**, en formato Como/Quiero/Para. Es un chequeo individual: confirma que cada persona entendió el ejercicio, no solo quien lo consolidó en la hoja de cálculo.
+
+> [!WARNING]
+> Si dos integrantes del mismo grupo entregan las mismas 3 historias escritas
+> a mano, es señal de que uno copió del otro en vez de revisar el backlog por
+> su cuenta.
+
 <br>
 
 ## ✅ Guía de evaluación
@@ -153,7 +175,9 @@ Tabla (Excel, Sheets, o Jira real) con estas columnas:
 | **Priorización en releases** | Cada historia en su release con una justificación de negocio defendible | La mayoría bien ubicada, pero con 2-3 decisiones sin criterio claro | Todo (o casi todo) quedó en un solo release |
 | **Criterios de aceptación (Gherkin)** | Casos concretos y verificables, cubren al menos un caso alterno o de error por historia relevante | Gherkin presente pero solo repite el título de la historia | Sin criterios de aceptación, o sin formato Gherkin |
 | **Mapa en draw.io** | Completo, legible, con actor identificado por tarjeta | Completo pero desordenado o difícil de leer | Incompleto o sin estructura de releases |
-| **Trabajo en equipo** | Evidencia de discusión real (ej. en el cierre) y reparto equilibrado | Participación desigual mencionada por el propio grupo | Trabajo hecho por una sola persona |
+| **Presentación** | Cubre las 6 diapositivas con contenido propio del caso y explica el criterio de priorización con claridad | Cubre las diapositivas pero de forma superficial, o solo lee lo que ya dice el backlog | Faltan diapositivas clave (objetivo, actores o épicas) |
+| **Historias escritas a mano (individual)** | Cada integrante entrega 3 historias distintas, coherentes con el backlog del grupo | Algunas historias muy parecidas entre integrantes, o mal formateadas | Historias idénticas entre integrantes, o ausentes |
+| **Trabajo en equipo** | Evidencia de discusión real (ej. en la diapositiva de priorización) y reparto equilibrado | Participación desigual mencionada por el propio grupo | Trabajo hecho por una sola persona |
 
 <br>
 
@@ -165,12 +189,8 @@ Tabla (Excel, Sheets, o Jira real) con estas columnas:
 - **Copiar la estructura del caso ejemplo sin adaptarla** al dominio propio (por ejemplo, dejar "canasta" en vez de traducirlo al equivalente de su caso).
 - **Historias demasiado grandes** ("Gestionar todo el catálogo") que en realidad esconden 4 o 5 historias distintas.
 - **Olvidar el actor dueño de cada tarjeta** en el mapa de draw.io — sin eso, no se puede aplicar después ningún filtro ni saber quién usa qué.
-
-<br>
-
-## ⏱️ Tiempo estimado
-
-**90-120 minutos** en una sola sesión de laboratorio, o repartido en dos sesiones cortas (lectura + backbone en la primera, historias + Jira en la segunda). Ajustable según el tiempo disponible en el parcelador.
+- **Presentación que solo repite el backlog en voz alta** sin explicar el criterio de priorización detrás de las decisiones.
+- **Historias escritas a mano idénticas entre compañeros de grupo**, señal de que se copiaron en vez de revisar el backlog cada uno por su cuenta.
 
 <br>
 
